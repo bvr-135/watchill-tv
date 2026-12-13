@@ -23,5 +23,5 @@ jobs:
       - run: cp WatchillTV/app/build/outputs/apk/debug/app-debug.apk watchill.apk
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: latest
+          tag_name: v${{ github.run_number }}
           files: watchill.apk
